@@ -1,0 +1,50 @@
+name: Feature request
+description: Propose a capability, integration or improvement.
+title: "feat: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the problem, not the implementation. A small, testable proposal is easier to review than a large one.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Who has the problem, and what do they do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: API shape, UX, or adapter. Include the error/refusal behavior if money moves.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Agent API / mandate
+        - Commerce orders
+        - Payments (EIP-3009 / x402)
+        - Cards
+        - Trading wallet
+        - MCP / SDK / adapters
+        - Audit / security
+        - Docs / examples
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a PR for this.
+        - label: I can help test this.

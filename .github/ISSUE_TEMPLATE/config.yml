@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and integration help
+    url: https://github.com/everest-an/protocol-banks---web3/discussions
+    about: Ask in GitHub Discussions. Include your stack and what you tried.
+  - name: Report a security vulnerability
+    url: https://github.com/everest-an/protocol-banks---web3/security/advisories/new
+    about: Please report security issues privately, not as a public issue.
+  - name: Agent API docs
+    url: https://www.protocolbanks.com/agent-api
+    about: Endpoints, mandate schema, error classes and examples.
+  - name: Sandbox
+    url: https://www.protocolbanks.com/sandbox
+    about: Create two disposable keys and run a live $1 quote without a wallet.

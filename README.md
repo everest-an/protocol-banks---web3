@@ -11,6 +11,9 @@
 [![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)](https://golang.org/)
 [![Prisma](https://img.shields.io/badge/Prisma-7-2D3748?logo=prisma)](https://www.prisma.io/)
 [![CI](https://github.com/everest-an/protocol-banks---web3/actions/workflows/ci.yml/badge.svg)](https://github.com/everest-an/protocol-banks---web3/actions/workflows/ci.yml)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Discussions](https://img.shields.io/badge/discussions-open-blue)](https://github.com/everest-an/protocol-banks---web3/discussions)
 
 [English](#overview) | [中文](#中文文档)
 
@@ -157,6 +160,29 @@ Legacy payment-era docs remain in `docs/` for the Business feature set.
 - The audit chain uses an `audit_chain_heads` row per actor; append upserts and locks that row, then writes the `AuditLog` event, so sequence numbers cannot fork under concurrency.
 - Rail semantics are documented in `docs/MANDATE_SEMANTICS.md`: payments/LLM use `AgentBudget`; trading uses the trading budget/risk engine; swap is quote-only; invoice is a payment request.
 - Integration harness: `TEST_DATABASE_URL=postgres://... npx prisma db push && pnpm test:db:budget`. It tests two concurrent debits, refund, and a serialized audit chain. Use a disposable database, never production.
+
+## Contributing
+
+Protocol Bank is open source and we want more builders integrating agents,
+writing adapters, and attacking the mandate model.
+
+- **Good first issues:** [good first issue](https://github.com/everest-an/protocol-banks---web3/labels/good%20first%20issue) · [help wanted](https://github.com/everest-an/protocol-banks---web3/labels/help%20wanted)
+- **Contributing guide:** [CONTRIBUTING.md](CONTRIBUTING.md) — setup, tests, PR conventions, DCO.
+- **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **Security:** [SECURITY.md](SECURITY.md) — private disclosure, scope, safe harbor. Do not open a public issue for a vulnerability.
+- **Support:** [SUPPORT.md](SUPPORT.md) — where to ask, what to include.
+- **Governance:** [GOVERNANCE.md](GOVERNANCE.md) — roles, RFCs, releases.
+- **Discussions:** https://github.com/everest-an/protocol-banks---web3/discussions
+- **Chat:** [Discord](https://discord.gg/aBeZEsfXkH) · [Telegram](https://t.me/protocolbanks)
+
+**Open source and commercial:** the server is **GPL-3.0-only**; the SDK and
+examples are **MIT**. The hosted service, support and compliance operations are
+the commercial product. The open code is the same mandate enforcement layer the
+hosted service runs — there is no weakened "community edition".
+
+If you are integrating an agent framework, start with the
+[sandbox](https://www.protocolbanks.com/sandbox) and open a Discussion with your
+stack; we will help scope the adapter.
 
 ## License
 
