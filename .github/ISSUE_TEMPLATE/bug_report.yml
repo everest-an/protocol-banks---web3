@@ -1,0 +1,60 @@
+name: Bug report
+description: Something is broken or behaves differently than documented.
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not include secrets, private keys, API keys, customer data or production database dumps.
+        For a security issue, use the private process in SECURITY.md instead of this form.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: "When I call POST /api/v1/agent/pay with ..., the response is ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Steps, request body, or a link to a small repo. Redact secrets.
+      placeholder: |
+        1. Create a sandbox key at /sandbox
+        2. Call ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or version
+      placeholder: "main @ 1566480 or v0.1.0"
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Windows 11, Node 20.18, pnpm 9.12, Chrome 131"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or response body
+      description: Include the request id and the exact error body. Redact tokens.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed secrets, private keys and customer data from this report.
+          required: true
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
