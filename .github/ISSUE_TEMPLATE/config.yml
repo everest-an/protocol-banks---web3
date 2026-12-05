@@ -1,10 +1,10 @@
 blank_issues_enabled: true
 contact_links:
   - name: Questions and integration help
-    url: https://github.com/everest-an/protocol-banks---web3/discussions
+    url: https://github.com/everest-an/protocolbanks/discussions
     about: Ask in GitHub Discussions. Include your stack and what you tried.
   - name: Report a security vulnerability
-    url: https://github.com/everest-an/protocol-banks---web3/security/advisories/new
+    url: https://github.com/everest-an/protocolbanks/security/advisories/new
     about: Please report security issues privately, not as a public issue.
   - name: Agent API docs
     url: https://www.protocolbanks.com/agent-api

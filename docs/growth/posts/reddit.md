@@ -79,7 +79,7 @@ system for non-custodial AI trading:
 - Per-user paper accounts, full risk engine (TP/SL, daily circuit breakers)
 - Paper mode free on real market data
 
-Repo: github.com/everest-an/protocol-banks---web3
+Repo: github.com/everest-an/protocolbanks
 Live: protocolbanks.com
 
 Feedback on the agent architecture welcome — especially the key-custody
@@ -105,7 +105,7 @@ Hyperliquid's agent wallets support trade-only permissions. The flow:
 5. Revocable on-chain at any time
 
 Live demo (paper mode, real markets): protocolbanks.com
-Source: github.com/everest-an/protocol-banks---web3
+Source: github.com/everest-an/protocolbanks
 
 ---
 

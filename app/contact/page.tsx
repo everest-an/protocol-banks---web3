@@ -36,7 +36,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-base sm:text-lg font-bold text-white mb-1">Socials</h3>
                   <p className="text-sm sm:text-base text-zinc-400">Twitter: @0xPrococolBank</p>
-                  <p className="text-sm sm:text-base text-zinc-400">GitHub: everest-an/protocol-banks---web3</p>
+                  <p className="text-sm sm:text-base text-zinc-400">GitHub: everest-an/protocolbanks</p>
                 </div>
               </div>
 

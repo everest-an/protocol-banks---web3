@@ -10,10 +10,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go)](https://golang.org/)
 [![Prisma](https://img.shields.io/badge/Prisma-7-2D3748?logo=prisma)](https://www.prisma.io/)
-[![CI](https://github.com/everest-an/protocol-banks---web3/actions/workflows/ci.yml/badge.svg)](https://github.com/everest-an/protocol-banks---web3/actions/workflows/ci.yml)
+[![CI](https://github.com/everest-an/protocolbanks/actions/workflows/ci.yml/badge.svg)](https://github.com/everest-an/protocolbanks/actions/workflows/ci.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Discussions](https://img.shields.io/badge/discussions-open-blue)](https://github.com/everest-an/protocol-banks---web3/discussions)
+[![Discussions](https://img.shields.io/badge/discussions-open-blue)](https://github.com/everest-an/protocolbanks/discussions)
 
 [English](#overview) | [中文](#中文文档)
 
@@ -166,13 +166,13 @@ Legacy payment-era docs remain in `docs/` for the Business feature set.
 Protocol Bank is open source and we want more builders integrating agents,
 writing adapters, and attacking the mandate model.
 
-- **Good first issues:** [good first issue](https://github.com/everest-an/protocol-banks---web3/labels/good%20first%20issue) · [help wanted](https://github.com/everest-an/protocol-banks---web3/labels/help%20wanted)
+- **Good first issues:** [good first issue](https://github.com/everest-an/protocolbanks/labels/good%20first%20issue) · [help wanted](https://github.com/everest-an/protocolbanks/labels/help%20wanted)
 - **Contributing guide:** [CONTRIBUTING.md](CONTRIBUTING.md) — setup, tests, PR conventions, DCO.
 - **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 - **Security:** [SECURITY.md](SECURITY.md) — private disclosure, scope, safe harbor. Do not open a public issue for a vulnerability.
 - **Support:** [SUPPORT.md](SUPPORT.md) — where to ask, what to include.
 - **Governance:** [GOVERNANCE.md](GOVERNANCE.md) — roles, RFCs, releases.
-- **Discussions:** https://github.com/everest-an/protocol-banks---web3/discussions
+- **Discussions:** https://github.com/everest-an/protocolbanks/discussions
 - **Chat:** [Discord](https://discord.gg/aBeZEsfXkH) · [Telegram](https://t.me/protocolbanks)
 
 **Open source and commercial:** the server is **GPL-3.0-only**; the SDK and

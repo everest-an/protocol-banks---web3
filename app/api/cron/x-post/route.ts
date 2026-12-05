@@ -19,7 +19,7 @@ import { renderScanCard, type ScanRow } from '@/lib/media/scan-card'
 export const maxDuration = 60
 export const dynamic = 'force-dynamic'
 
-const REPO = 'everest-an/protocol-banks---web3'
+const REPO = 'everest-an/protocolbanks'
 const GH_HEADERS = { Accept: 'application/vnd.github+json', 'User-Agent': 'protocol-bank-x-post' }
 
 const PRODUCT =

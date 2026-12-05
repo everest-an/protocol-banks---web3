@@ -124,7 +124,7 @@ pnpm prisma db pull
 **方法 1 - 自动化脚本（推荐）：**
 
 ```bash
-cd "e:\Protocol Bank\Development\历史版本\protocol-banks---web3-main"
+cd "e:\Protocol Bank\Development\历史版本\protocolbanks-main"
 
 # Windows
 scripts\run-migration.bat

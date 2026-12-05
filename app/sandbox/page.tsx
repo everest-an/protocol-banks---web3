@@ -116,7 +116,7 @@ export default function SandboxPage() {
             Use it from Claude
           </Link>
           <a
-            href="https://github.com/everest-an/protocol-banks---web3/tree/main/examples/agent-commerce"
+            href="https://github.com/everest-an/protocolbanks/tree/main/examples/agent-commerce"
             target="_blank"
             rel="noopener noreferrer"
             className="text-primary underline"

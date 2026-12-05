@@ -6,7 +6,7 @@
   ],
   "github": {
     "user": "everest-an",
-    "repos": ["everest-an/protocol-banks---web3"],
+    "repos": ["everest-an/protocolbanks"],
     "queries": ["hyperliquid trading bot stars:>100", "mcp server stars:>500"],
     "max": 6
   },

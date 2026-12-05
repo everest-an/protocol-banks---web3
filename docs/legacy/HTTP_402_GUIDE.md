@@ -590,7 +590,7 @@ npm run dev
 
 ## 联系支持
 
-- GitHub Issues: https://github.com/everest-an/protocol-banks---web3/issues
+- GitHub Issues: https://github.com/everest-an/protocolbanks/issues
 - Twitter: [@0xPrococolBank](https://x.com/0xPrococolBank)
 - Email: everest9812@gmail.com
 

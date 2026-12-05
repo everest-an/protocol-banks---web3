@@ -18,8 +18,8 @@ security issues, **do not open a public issue** — follow [SECURITY.md](SECURIT
 - **Bug reports** — a minimal reproduction with the request id and the exact
   error body.
 
-Look for issues labelled [`good first issue`](https://github.com/everest-an/protocol-banks---web3/labels/good%20first%20issue)
-or [`help wanted`](https://github.com/everest-an/protocol-banks---web3/labels/help%20wanted).
+Look for issues labelled [`good first issue`](https://github.com/everest-an/protocolbanks/labels/good%20first%20issue)
+or [`help wanted`](https://github.com/everest-an/protocolbanks/labels/help%20wanted).
 
 ## Development setup
 

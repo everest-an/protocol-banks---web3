@@ -14,7 +14,7 @@ import guideJson from "./guide.json"
 
 const guideMd: string = guideJson
 
-const GITHUB_BLOB = "https://github.com/everest-an/protocol-banks---web3/blob/main/docs/"
+const GITHUB_BLOB = "https://github.com/everest-an/protocolbanks/blob/main/docs/"
 
 type Block =
   | { kind: "h"; level: 1 | 2 | 3; text: string }

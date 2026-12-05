@@ -169,12 +169,12 @@ export default function PrivacyPolicy() {
               <li>
                 GitHub:{" "}
                 <a
-                  href="https://github.com/everest-an/protocol-banks---web3"
+                  href="https://github.com/everest-an/protocolbanks"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-500 hover:underline"
                 >
-                  github.com/everest-an/protocol-banks---web3
+                  github.com/everest-an/protocolbanks
                 </a>
               </li>
             </ul>
