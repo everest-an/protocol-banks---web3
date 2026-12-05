@@ -11,7 +11,7 @@ fix or upgrade.
 **Do not open a public issue for a security problem.**
 
 Preferred: open a private advisory via
-[GitHub Security Advisories](https://github.com/everest-an/protocol-banks---web3/security/advisories/new).
+[GitHub Security Advisories](https://github.com/everest-an/protocolbanks/security/advisories/new).
 
 If you cannot use GitHub, email **everest9812@gmail.com** with the subject
 `[SECURITY] Protocol Bank — <short title>`. Include:

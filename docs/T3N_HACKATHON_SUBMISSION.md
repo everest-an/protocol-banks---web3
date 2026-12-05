@@ -28,8 +28,8 @@ never see.
 
 - UI: https://www.protocolbanks.com/t3n-vault
 - Video: https://www.protocolbanks.com/t3n-vault-demo.mp4
-- Source: https://github.com/everest-an/protocol-banks---web3
-- Docs: https://github.com/everest-an/protocol-banks---web3/blob/main/docs/T3N_PRIVATE_VENDOR_VAULT.md
+- Source: https://github.com/everest-an/protocolbanks
+- Docs: https://github.com/everest-an/protocolbanks/blob/main/docs/T3N_PRIVATE_VENDOR_VAULT.md
 - API: `POST /api/t3n/vendor-check` (SIWE), `GET /api/t3n/demo` (fixed demo vendor),
   `GET /api/t3n/status`
 

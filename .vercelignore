@@ -4,8 +4,8 @@
 /contracts/**
 
 # Protocol Bank copies (if any)
-protocol-banks---web3/
-protocol-banks---web3-main/
+protocolbanks/
+protocolbanks-main/
 
 # Development files
 *.sql

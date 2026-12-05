@@ -51,7 +51,7 @@ netstat -an | findstr :51214
 psql -h localhost -p 51214 -U postgres -c "SELECT version();"
 
 # 方法 3: 使用 Prisma
-cd "e:\Protocol Bank\Development\历史版本\protocol-banks---web3-main"
+cd "e:\Protocol Bank\Development\历史版本\protocolbanks-main"
 pnpm prisma db execute --stdin <<< "SELECT 1;"
 ```
 
@@ -60,7 +60,7 @@ pnpm prisma db execute --stdin <<< "SELECT 1;"
 一旦数据库成功运行，执行以下命令推送 schema：
 
 ```bash
-cd "e:\Protocol Bank\Development\历史版本\protocol-banks---web3-main"
+cd "e:\Protocol Bank\Development\历史版本\protocolbanks-main"
 
 # 推送 Prisma schema
 pnpm prisma db push

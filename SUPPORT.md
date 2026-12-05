@@ -12,10 +12,10 @@
 
 | Topic | Where |
 |---|---|
-| Setup, integration, "how do I..." | [GitHub Discussions](https://github.com/everest-an/protocol-banks---web3/discussions) |
-| Bug with a reproduction | [Open a bug report](https://github.com/everest-an/protocol-banks---web3/issues/new?template=bug_report.yml) |
-| Feature proposal | [Open a feature request](https://github.com/everest-an/protocol-banks---web3/issues/new?template=feature_request.yml) |
-| Security vulnerability | [Private advisory](https://github.com/everest-an/protocol-banks---web3/security/advisories/new) — see [SECURITY.md](SECURITY.md) |
+| Setup, integration, "how do I..." | [GitHub Discussions](https://github.com/everest-an/protocolbanks/discussions) |
+| Bug with a reproduction | [Open a bug report](https://github.com/everest-an/protocolbanks/issues/new?template=bug_report.yml) |
+| Feature proposal | [Open a feature request](https://github.com/everest-an/protocolbanks/issues/new?template=feature_request.yml) |
+| Security vulnerability | [Private advisory](https://github.com/everest-an/protocolbanks/security/advisories/new) — see [SECURITY.md](SECURITY.md) |
 | Chat | [Discord](https://discord.gg/aBeZEsfXkH) · [Telegram](https://t.me/protocolbanks) |
 | Commercial pilot / partnership | https://www.protocolbanks.com/contact |
 

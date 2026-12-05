@@ -1,4 +1,4 @@
-﻿# Protocol Banks
+# Protocol Banks
 
 **The Enterprise-Grade Omnichain Banking Infrastructure**
 
@@ -130,8 +130,8 @@ Protocol Banks is a comprehensive digital banking platform designed for modern e
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/everest-an/protocol-banks---web3.git
-   cd protocol-banks---web3
+   git clone https://github.com/everest-an/protocolbanks.git
+   cd protocolbanks
    ```
 
 2. **Install dependencies**
@@ -205,7 +205,7 @@ Protocol Banks is a comprehensive digital banking platform designed for modern e
 
 - Email: everest9812@gmail.com
 - Twitter: [@0xPrococolBank](https://x.com/0xPrococolBank)
-- GitHub: [everest-an/protocol-banks---web3](https://github.com/everest-an/protocol-banks---web3)
+- GitHub: [everest-an/protocolbanks](https://github.com/everest-an/protocolbanks)
 
 ## License
 

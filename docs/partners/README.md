@@ -15,4 +15,4 @@ Company registration, UBO, bank and contact details are **not** in this public
 repository. They are provided separately in the signed KYB submission.
 
 The source code is public under GPL-3.0-only:
-https://github.com/everest-an/protocol-banks---web3
+https://github.com/everest-an/protocolbanks

@@ -33,7 +33,7 @@ export default function WhitepaperPage() {
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-6 sm:mt-8">
             <Link
-              href="https://github.com/everest-an/protocol-banks---web3/blob/main/WHITEPAPER.md"
+              href="https://github.com/everest-an/protocolbanks/blob/main/WHITEPAPER.md"
               target="_blank"
               className="flex items-center justify-center gap-2 px-4 sm:px-6 py-2.5 sm:py-3 bg-primary text-primary-foreground font-bold rounded hover:bg-primary/90 transition-colors text-sm sm:text-base"
             >
@@ -41,7 +41,7 @@ export default function WhitepaperPage() {
               Read Full on GitHub
             </Link>
             <Link
-              href="https://github.com/everest-an/protocol-banks---web3"
+              href="https://github.com/everest-an/protocolbanks"
               target="_blank"
               className="flex items-center justify-center gap-2 px-4 sm:px-6 py-2.5 sm:py-3 bg-muted border border-border text-foreground rounded hover:bg-muted/80 transition-colors text-sm sm:text-base"
             >
@@ -373,7 +373,7 @@ buyer   POST /commerce/orders/complete { orderId }`}
                 Contact Sales <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4" />
               </Link>
               <Link
-                href="https://github.com/everest-an/protocol-banks---web3"
+                href="https://github.com/everest-an/protocolbanks"
                 className="text-sm sm:text-base text-muted-foreground hover:text-foreground flex items-center gap-1"
               >
                 Contribute on GitHub <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4" />

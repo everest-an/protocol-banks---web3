@@ -122,7 +122,7 @@ to acknowledge within 72 hours.
 
 ## 10. What the provider can verify
 
-- Public source: https://github.com/everest-an/protocol-banks---web3 (GPL-3.0-only).
+- Public source: https://github.com/everest-an/protocolbanks (GPL-3.0-only).
 - OpenAPI contract: https://protocolbanks.com/api/agent.openapi.json.
 - Security contact: the form above; company registration and UBO documents are
   provided separately in the signed KYB submission.

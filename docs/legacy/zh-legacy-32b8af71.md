@@ -222,7 +222,7 @@ netstat -an | findstr :51214
 ### 步骤 2: 执行迁移
 
 ```bash
-cd "e:\Protocol Bank\Development\历史版本\protocol-banks---web3-main"
+cd "e:\Protocol Bank\Development\历史版本\protocolbanks-main"
 
 # 使用自动化脚本
 scripts\run-migration.bat

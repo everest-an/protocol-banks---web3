@@ -73,7 +73,7 @@ QDay faucet.
 ## Live deployment
 
 - App: https://www.protocolbanks.com/aevum-pay
-- Source: https://github.com/everest-an/protocol-banks---web3
+- Source: https://github.com/everest-an/protocolbanks
 - Network: QDay Aevum Testnet only
 
 ## Security notes

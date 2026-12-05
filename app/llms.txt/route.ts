@@ -142,7 +142,7 @@ This is direct, non-custodial payment (no escrow yet). The termsHash binds the
 order, quote and receipt; delivery proof and dispute/refund state are durable.
 Public directory: https://www.protocolbanks.com/agent-commerce (GET /api/v1/agent/commerce/directory)
 Architecture: https://www.protocolbanks.com/whitepaper
-GitHub doc: https://github.com/everest-an/protocol-banks---web3/blob/main/docs/AGENT_COMMERCE.md
+GitHub doc: https://github.com/everest-an/protocolbanks/blob/main/docs/AGENT_COMMERCE.md
 
 ## Legal
 

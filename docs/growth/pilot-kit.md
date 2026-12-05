@@ -45,7 +45,7 @@ Subject: `the exact refusal a runaway agent gets`
 Subject: `one tool manifest, your framework`
 
 > If you use the Vercel AI SDK, LangChain or Mastra, the wiring is a manifest +
-> `jsonSchema()`. Runnable starters: github.com/everest-an/protocol-banks---web3/tree/main/integrations
+> `jsonSchema()`. Runnable starters: github.com/everest-an/protocolbanks/tree/main/integrations
 > Sandbox keys are free. If it's easier, I'll do the first integration with you
 > on a call.
 
